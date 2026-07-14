@@ -1,0 +1,3 @@
+hall
+inventory:Book:A dusty book titled 'The History of Java'.
+inventory:Key:A rusty iron key. Looks like it belongs to an old lock.
